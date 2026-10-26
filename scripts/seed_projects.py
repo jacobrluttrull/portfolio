@@ -37,13 +37,24 @@ def seed_projects():
     try:
         projects = [
             Project(
+                title = "PandaLily Streamer Website",
+                description = "A live website for a VTuber streamer, with her social links, lore, commissioned art, model credits and a searchable soundboard of stream clips. The SvelteKit frontend is prerendered to static HTML. A Go API serves the soundboard from Turso and Cloudflare R2, with range-request streaming, signed download links, play counts and rate limiting. A Go CLI handles clip uploads, renames and dedupes. One Docker container on Railway serves the site and the API, behind Cloudflare.",
+                tech_stack = "SvelteKit, Go, TypeScript, Turso (SQLite), Cloudflare R2, Docker, Railway, GitHub Actions",
+                github_link = "https://pandalily.tv",  # repo is private, so link the live site
+                image_url = "/static/images/pandalily.webp",
+                duration = "August 2026 - Present",
+                display_order = 1,
+                is_featured = True,
+                highlight = "Live in production at pandalily.tv"
+            ),
+            Project(
                 title = "Gator (RSS Feed Aggregator)",
                 description = "A CLI RSS feed aggregator written in Go, backed by PostgreSQL. Users register, follow and unfollow RSS feeds, and Gator continuously fetches new posts from the least-recently-updated feed on a timer, storing them in the database for browsing from the terminal.",
                 tech_stack = "Go, PostgreSQL, sqlc, goose",
                 github_link = "https://github.com/jacobrluttrull/gator",
                 image_url = "/static/images/rssagg-v3.webp",
                 duration = "July 2026",
-                display_order = 1,
+                display_order = 2,
                 is_featured = True
             ),
             Project(
@@ -53,7 +64,7 @@ def seed_projects():
                 github_link= "https://github.com/jacobrluttrull/prod-diabetic-capstone",
                 image_url = "/static/images/diabetic.webp",
                 duration = "August 2025 - September 2025",
-                display_order = 3,
+                display_order = 4,
                 is_featured = True
             ),
             Project(
@@ -65,8 +76,8 @@ def seed_projects():
                 github_link= "https://github.com/jacobrluttrull/oklahoma_sooners_dashboard",
                 image_url = "/static/images/ousoonerproject.webp",
                 duration = "October 2025 - November 2025",
-                display_order = 2,
-                is_featured = True
+                display_order = 3,
+                is_featured = False
             ),
             Project(
                 title= "Static Site Generator",
@@ -75,7 +86,7 @@ def seed_projects():
                 github_link= "https://github.com/jacobrluttrull/static_site_generator",
                 image_url = "/static/images/staticsite.webp",
                 duration = "February 2026",
-                display_order = 4,
+                display_order = 5,
                 is_featured = False
             ),
             Project(
@@ -85,7 +96,7 @@ def seed_projects():
                 github_link = "https://github.com/jacobrluttrull/AI_Bot",
                 image_url = "/static/images/aibot.webp",
                 duration = "January 2026 - February 2026",
-                display_order = 5,
+                display_order = 6,
                 is_featured = False
             ),
             Project(
@@ -95,7 +106,7 @@ def seed_projects():
                 github_link = "https://github.com/jacobrluttrull/pokedex",
                 image_url = "/static/images/pokedexcli.webp",
                 duration = "June 2026",
-                display_order = 6,
+                display_order = 7,
                 is_featured = False
             ),
             Project(
@@ -105,7 +116,7 @@ def seed_projects():
                 github_link = "https://github.com/jacobrluttrull/python_git",
                 image_url = "/static/images/pythongit.webp",
                 duration = "November 2025 - January 2026",
-                display_order = 7,
+                display_order = 8,
                 is_featured = False
             ),
             Project(
@@ -115,7 +126,7 @@ def seed_projects():
                 github_link = "https://github.com/jacobrluttrull/package-routing-optimizer",
                 image_url = "/static/images/packageoptimizer.webp",
                 duration = "September 2025",
-                display_order = 8,
+                display_order = 9,
                 is_featured = False
             ),
             Project(
@@ -125,7 +136,7 @@ def seed_projects():
                 github_link = "https://github.com/jacobrluttrull/D326-adv-data-mgmnt",
                 image_url = "/static/images/database326.webp",
                 duration = "June 2024",
-                display_order = 9,
+                display_order = 10,
                 is_featured = False
             ),
             Project(
@@ -135,7 +146,7 @@ def seed_projects():
                 github_link = "https://github.com/jacobrluttrull/asteroidsgame",
                 image_url = "/static/images/asteroids.webp",
                 duration = "December 2025",
-                display_order = 10,
+                display_order = 11,
                 is_featured = False
             ),
         ]

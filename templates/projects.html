@@ -30,7 +30,7 @@
                 {% for project in featured_projects %}
                 <article class="project-card project-card--featured">
                     {% if project.image_url %}
-                    <a href="{{ project.github_link }}" target="_blank" rel="noopener noreferrer" aria-label="{{ project.title }} on GitHub, opens in a new tab">
+                    <a href="{{ project.github_link }}" target="_blank" rel="noopener noreferrer" aria-label="{{ project.title }} on {{ 'GitHub' if 'github.com' in project.github_link else 'the live site' }}, opens in a new tab">
                         <img src="{{ project.image_url }}" alt="{{ project.title }}" class="project-image{% if project.image_url == '/static/images/diabetic.webp' %} project-image--contain{% endif %}" loading="lazy" decoding="async" width="800" height="450">
                     </a>
                     {% endif %}
@@ -41,7 +41,7 @@
                     <p class="project-highlight">{{ project.highlight }}</p>
                     {% endif %}
                     <p class="project-duration">{{ project.duration }}</p>
-                    <a href="{{ project.github_link }}" target="_blank" rel="noopener noreferrer" class="btn-outline-accent">View on GitHub &gt;</a>
+                    <a href="{{ project.github_link }}" target="_blank" rel="noopener noreferrer" class="btn-outline-accent">View {{ 'on GitHub' if 'github.com' in project.github_link else 'live site' }} &gt;</a>
                 </article>
                 {% endfor %}
             </div>
@@ -56,7 +56,7 @@
                 <li class="more-project-row">
                     <span class="more-project-title">{{ project.title }}</span>
                     {{ tech_chips(project.tech_stack) }}
-                    <a href="{{ project.github_link }}" target="_blank" rel="noopener noreferrer" class="btn-outline-accent more-project-link">GitHub &gt;</a>
+                    <a href="{{ project.github_link }}" target="_blank" rel="noopener noreferrer" class="btn-outline-accent more-project-link">{{ 'GitHub' if 'github.com' in project.github_link else 'Live site' }} &gt;</a>
                 </li>
                 {% endfor %}
             </ul>
